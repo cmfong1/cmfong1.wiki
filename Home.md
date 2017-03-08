@@ -1,0 +1,1 @@
+[Post-pregnancy weight loss](http://dailytreatments.com/weight-loss-after-pregnancy/) is tough. However, there are countless real life examples to confirm that it can be done with a little of dedication and time.
